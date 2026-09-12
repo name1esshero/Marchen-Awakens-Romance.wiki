@@ -5,9 +5,10 @@
 - [Build verification](Build-verification)
 - [Setup audit history](Setup-audit-history)
 - [Graphics](Graphics)
+- [Map editor](Map-editor)
+- [Sprite rendering](Sprite-rendering)
 - [Background images](Background-images)
 - [Sound](Sound)
 - [Translation](Translation)
-- [Reports](Reports)
-
 - [Documentation workflow](Documentation-workflow)
+- [Reports](Reports)
